@@ -34,6 +34,7 @@ export default function AddArticle() {
       );
 
       console.log("Added article", response.data);
+      window.alert('article added')
     } catch (error) {
       console.error("Article creation failed:", error);
     }
